@@ -55,6 +55,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "_-LyatgbSWDfQ3cEY5JDj0Z6mj5uHBpcxMKXG3EBLqg",
+  },
 };
 
 const globalSchema = {
